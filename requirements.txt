@@ -1,0 +1,7 @@
+# Python dependencies for the benchmark and plotting scripts
+# Install with:  pip install -r requirements.txt
+
+torch>=2.0.0        # PyTorch with CUDA support (install the CUDA-enabled wheel
+                    # from https://pytorch.org/get-started/locally/)
+matplotlib>=3.7.0   # Plotting
+numpy>=1.24.0       # Numeric helpers (pulled in by torch anyway)

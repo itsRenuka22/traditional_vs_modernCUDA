@@ -1,0 +1,2 @@
+# This directory is where benchmark output CSVs and plots are written.
+# The files themselves are git-ignored; only this placeholder is tracked.
